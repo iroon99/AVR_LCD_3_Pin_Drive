@@ -1,0 +1,31 @@
+RAM Allocation [bytes]
+Variable                                                                          Address   Size
+------------------------------------------------------------------------------------------------
+str                                                                               0x0260      16
+
+EEPROM Allocation [bytes]
+Variable                                                                          Address   Size
+------------------------------------------------------------------------------------------------
+
+Register Allocation
+Variable                                                                          Register  Size
+------------------------------------------------------------------------------------------------
+num                                                                               R4,R5        2
+
+FLASH Allocation [words]
+Function                                                                          Address   Size
+------------------------------------------------------------------------------------------------
+main                                                                              0x00070     37
+shcp_clk                                                                          0x00095      2
+stcp_clk                                                                          0x00097      5
+make_data                                                                         0x0009C     48
+send_shift                                                                        0x000CC     43
+lcd_init                                                                          0x00103     11
+lcd_gotoxy                                                                        0x0010E     43
+lcd_putchar                                                                       0x00139     23
+lcd_puts                                                                          0x00150     26
+put_buff_G100                                                                     0x0016A     62
+_print_G100                                                                       0x001A8    308
+sprintf                                                                           0x002DC     52
+strlen                                                                            0x00310     12
+strlenf                                                                           0x0031C     13

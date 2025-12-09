@@ -1,0 +1,44 @@
+#include <mega32.h>
+#include <delay.h>
+#include <stdio.h>
+#include "lcd_drive.h"
+
+unsigned char str[16] = "Hello";
+int num = 0;
+
+void main(void)
+{
+    //Init
+    lcd_init();
+    
+    //Test gotoxy
+    lcd_gotoxy(1, 1);
+    
+    //Test sending a single char
+    lcd_putchar('A');
+    delay_ms(1000);
+    
+    //Clear test
+    lcd_clear(); 
+    delay_ms(1000); 
+    
+    //Send char array as string
+    lcd_puts(str); 
+    delay_ms(1000);
+    lcd_clear();
+    delay_ms(1);
+    
+    //Send a String without array variable
+    lcd_puts("Bye");
+    delay_ms(1000);
+    lcd_clear();
+    delay_ms(1);
+    
+    while (1)
+    {
+        sprintf(str,"Number=%d",num);
+        lcd_puts(str);
+        delay_ms(500);
+        num ++;
+    }            
+}
